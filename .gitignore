@@ -1,0 +1,8 @@
+data/
+.env*
+*.csv
+*.pdf
+*.eml
+__pycache__/
+credentials*.json
+token*.json
